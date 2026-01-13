@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';">
+    <meta charset="UTF-8">
+    <title>XSS Demo</title>
+</head>
+<body>
+    <h1>Leave a Comment</h1>
+    <textarea id="comment"></textarea>
+    <button onclick="addComment()">Submit</button>
+    <div id="divComments"></div>
+    <script src="index.js" />
+</body>
+</html>
